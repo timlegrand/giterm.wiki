@@ -1,3 +1,5 @@
+### Todo
+
 - [ ] Improve message passing to Panels and clarify `handle_event` and `rungit` functions purposes
 - [ ] Create two (linked-but-) separate Pads, one for log history, and another for Author, Data and SHA1 information
 - [ ] Add the "Uncommitted changes" line at the top of Log History when working copy is dirty
@@ -11,7 +13,7 @@
 - [ ] Why not using the [GitPython package](https://github.com/gitpython-developers/GitPython) for git comands?
 
 
-# Done
+### Done
 
 - [x] Start Diff View with diff of first item of Changes automatically
 - [x] Use REVERSE text for hovering, BOLD text for current state (commit/branch/tag/selected file), and fast BLINKING for selection
