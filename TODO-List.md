@@ -17,7 +17,7 @@
 - [ ] Change `Windows` for `Pads` so we can to scroll horizontally
 - [ ] Why not using the [GitPython package](https://github.com/gitpython-developers/GitPython) for git commands?
 - [ ] Use REVERSE text for hovering, BOLD text for current state (commit/branch/tag/selected file), and fast BLINKING for selection
-- [ ] Evaluate/Use [urwid](http://urwid.org/index.html) instead of curses to ease panel management, event handling and inter-panel communications
+- [ ] Evaluate [urwid](http://urwid.org/index.html) as a replacement for `curses` in the goal of easing panel management, event handling and inter-panel communications
 
 ### Done
 
