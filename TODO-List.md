@@ -1,6 +1,6 @@
 ### Todo
 
-- [ ] On Giterm start: find and locate Giterm at working copy root to handle Git root-relative paths correctly
+- [ ] On Giterm start: find and locate Giterm at working copy root to handle Git root-relative paths correctly (we could `cd` to `git rev-parse --show-toplevel`)
 - [ ] Improve message passing to Panels to clarify `handle_event` and `rungit` functions purposes
 - [ ] Create two (linked-but-) separate Pads, one for log history, and another for Author, Data and SHA1 information so:
     - both panels scroll as one
