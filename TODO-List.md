@@ -1,6 +1,5 @@
 ### Todo
 
-- [ ] On Giterm start: find and locate Giterm at working copy root to handle Git root-relative paths correctly (we could `cd` to `git rev-parse --show-toplevel`)
 - [ ] Improve message passing to Panels to clarify `handle_event` and `rungit` functions purposes
 - [ ] Create two (linked-but-) separate Pads, one for log history, and another for Author, Data and SHA1 information so:
     - both panels scroll as one
@@ -22,6 +21,7 @@
 
 ### Done
 
+- [x] On Giterm start: find and locate Giterm at working copy root to handle Git root-relative paths correctly (we could `cd` to `git rev-parse --show-toplevel`)
 - [x] Diff View: initialize Diff View with content of first item from Changes list 
 - [x] Diff View: fix support for directories and directory contents
 - [x] Diff View: shift left window content to reduce alinea to the bare minimum, while keeping code indentation
